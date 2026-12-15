@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [2.0.2] - 2026-12-15
+- rfc6902@6
+- uuid@14
+- mocha@12
+- mongodb-memory-server@12
+- chai@6.3
+- rollup@4.71
+
 ## [2.0.1] - 2026-07-28
 
 ### Changed
