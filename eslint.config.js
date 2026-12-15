@@ -12,6 +12,9 @@ export default [
             'quotes': ['error', 'single'],
             'semi': ['error', 'always'],
             'quote-props': ['error', 'consistent'],
+
+            // Test rules
+            'mocha/no-setup-in-suite': ['error'],
         }
     }
 ];

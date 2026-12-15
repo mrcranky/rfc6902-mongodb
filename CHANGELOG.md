@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - mongodb-memory-server@12
 - chai@6.3
 - rollup@4.71
+- eslint@10
+- eslint-plugin-mocha@11
 
 ## [2.0.1] - 2026-07-28
 

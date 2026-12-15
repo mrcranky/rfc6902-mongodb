@@ -548,7 +548,7 @@ describe('Updates For Patch', function() {
     });
 
     describe('Standard JSON patch tests', function() {
-        /* eslint mocha/no-setup-in-describe: "off" */ // Because we're generating dynamic tests here
+        /* eslint mocha/no-setup-in-suite: "off" */ // Because we're generating dynamic tests here
 
         // Loop through all the test patches in the standard set.
         // Aside from a few unsupported operations we skip, all should pass.
